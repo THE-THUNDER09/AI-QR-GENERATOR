@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI QR Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="light">
+  <div class="container">
+    <h1>AI QR GENERATOR</h1>
+    <p>Add any link (Video, Reel, or Website) and generate a QR code instantly.</p>
+    
+    <input type="text" id="linkInput" placeholder="Enter your link here">
+    <div>
+      <button onclick="generateQR()">Generate QR</button>
+      <button onclick="remakeQR()">Remake</button>
+    </div>
+
+    <canvas id="qrCode"></canvas>
+
+    <button class="mode-toggle" onclick="toggleMode()">Toggle Light/Dark Mode</button>
+  </div>
+
+  <!-- QRCode.js library -->
+  <script src="https://cdn.jsdelivr.net/npm/qrcode/build/qrcode.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

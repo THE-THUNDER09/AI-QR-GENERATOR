@@ -1,0 +1,95 @@
+/* General styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  transition: background 0.5s, color 0.5s;
+}
+
+body.light {
+  background: #ffffff;
+  color: #000000;
+}
+
+body.dark {
+  background: #121212;
+  color: #ffffff;
+}
+
+.container {
+  text-align: center;
+  max-width: 600px;
+  width: 90%;
+  padding: 20px;
+  border-radius: 15px;
+  background: rgba(50, 132, 156, 0.795);
+  box-shadow: 0 0 20px rgba(0, 255, 255, 0.6),
+              0 0 40px rgba(0, 255, 255, 0.4);
+}
+
+
+/* RGB animated text */
+h1 {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+  background: linear-gradient(90deg, red, orange, yellow, green, cyan, blue, violet);
+  background-size: 400% 400%;
+  background-clip: text;              /* Standard */
+  -webkit-background-clip: text;      /* For Chrome/Safari/Edge */
+  -webkit-text-fill-color: transparent;
+  animation: rgbFlow 6s infinite linear;
+}
+
+
+@keyframes rgbFlow {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+input {
+  padding: 10px;
+  width: 80%;
+  border: none;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  font-size: 1rem;
+  outline: none;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  margin: 5px;
+  transition: transform 0.2s, background 0.3s, box-shadow 0.3s;
+}
+
+button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 10px rgba(0,255,255,0.6);
+}
+
+#qrCode {
+  margin-top: 20px;
+  opacity: 0;
+  transition: opacity 0.6s ease-in-out;
+}
+
+/* Mode toggle */
+.mode-toggle {
+  margin-top: 20px;
+  padding: 8px 15px;
+  border-radius: 8px;
+}
